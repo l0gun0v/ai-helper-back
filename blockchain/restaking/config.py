@@ -1,0 +1,24 @@
+# lido
+stake_data = (
+    "0xa1903eab000000000000000000000000000000000000000000000000000000000000000001"
+)
+stake_gas = 200000
+lido_address = "0xae7ab96520DE3A18E5e111B5EaAb095312D7fE84"
+network = "ETHEREUM"
+
+# eigen layer
+
+strategy_manager = "0x858646372CC42E1A627fcE94aa7A7033e7CF075A"
+depositIntoStrategyGas = 400000
+best_strategy = "0x93c4b944D05dfe6df7645A86cd2206016c51564D"
+
+
+delegateToGas = 200000
+delegationManager = "0x39053D51B77DC0d36036Fc1fCc8Cb819df8Ef37A"
+best_operator = "0x5ACCC90436492F24E6aF278569691e2c942A676d"
+approverSignatureAndExpiry = ("0x", 0)
+approverSalt = "0x0000000000000000000000000000000000000000000000000000000000000000"
+
+
+queueWithdrawalsGas = 200000
+undelegateGas = 150000

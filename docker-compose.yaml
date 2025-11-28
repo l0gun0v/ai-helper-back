@@ -1,0 +1,24 @@
+version: '3.8'
+
+services:
+
+  db:
+    image: postgres:13.0-alpine
+    container_name: 'db'
+    environment:
+      - POSTGRES_USER=serverapi
+      - POSTGRES_PASSWORD=postgres
+      - POSTGRES_DB=linkmaker
+    ports:
+      - "5435:5432"
+
+
+  helper-backend:
+    depends_on:
+      - db
+    build:
+      dockerfile: helper/Dockerfile
+    container_name: 'helper-backend'
+    restart: always
+    ports:
+      - "8000:8000"
